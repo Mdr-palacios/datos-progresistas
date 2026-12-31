@@ -1,6 +1,8 @@
 # Introducción en Español a Datos Progresistas
 
-Course page for the Generation Data Spanish Intro to Progressive Data course, January 26 to February 11, 2027.
+The course page and application for January 26 to February 11, 2027 are on the Generation Data website:
 
-- Spanish: https://mdr-palacios.github.io/datos-progresistas/
-- English: https://mdr-palacios.github.io/datos-progresistas/index-en.html
+- Spanish: https://www.generationdata.org/datos-2027
+- English: https://www.generationdata.org/datos-2027-en
+
+The pages in this repository forward there. Keep the `assets/` folder: the website loads its images from it.
