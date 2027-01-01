@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Generation Data//SIPD 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Curso de datos en español 2027
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:STANDARD
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sipd2027-0104-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Abre la solicitud (Generation Data)
+DESCRIPTION:Toma de 20 a 30 minutos.\nMás información: https://www.gene
+ rationdata.org/datos-2027
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre la solicitud
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0114-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T200000
+TRANSP:OPAQUE
+SUMMARY:Sesión informativa (Generation Data)
+DESCRIPTION:En línea. Regístrate: https://docs.google.com/forms/d/e/1FA
+ IpQLSdVqbeof763LvJkBXa1K3flrsyflA2F4YT0tdXxTr6QWrTYAw/viewform\nMás inf
+ ormación: https://www.generationdata.org/datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sesión informativa
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0119-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:Último día para solicitar (Generation Data)
+DESCRIPTION:Hasta las 11:59 pm\, hora del Este.\nMás información: https
+ ://www.generationdata.org/datos-2027
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Último día para solicitar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0121-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+TRANSP:TRANSPARENT
+SUMMARY:Vence el primer pago (Generation Data)
+DESCRIPTION:El curso cuesta $100 en total.\nMás información: https://ww
+ w.generationdata.org/datos-2027
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence el primer pago
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0122-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:Último día para aceptar tu lugar (Generation Data)
+DESCRIPTION:Hasta las 11:59 pm\, hora del Este.\nMás información: https
+ ://www.generationdata.org/datos-2027
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Último día para aceptar tu lugar
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0125-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270125T183000
+DTEND;TZID=America/New_York:20270125T193000
+TRANSP:OPAQUE
+SUMMARY:Preparación técnica (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Preparación técnica
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0126-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270126T183000
+DTEND;TZID=America/New_York:20270126T210000
+TRANSP:OPAQUE
+SUMMARY:Clase 1: fórmulas en Google Sheets (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Clase 1: fórmulas en Google Sheets
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0127-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270127T183000
+DTEND;TZID=America/New_York:20270127T210000
+TRANSP:OPAQUE
+SUMMARY:Clase 2: limpieza y formularios (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Clase 2: limpieza y formularios
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0128-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270128T183000
+DTEND;TZID=America/New_York:20270128T210000
+TRANSP:OPAQUE
+SUMMARY:Clase 3: Action Network y WhatsApp (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Clase 3: Action Network y WhatsApp
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0202-pago-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:Vence el segundo pago (Generation Data)
+DESCRIPTION:El curso cuesta $100 en total.\nMás información: https://ww
+ w.generationdata.org/datos-2027
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vence el segundo pago
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0202-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270202T183000
+DTEND;TZID=America/New_York:20270202T210000
+TRANSP:OPAQUE
+SUMMARY:Clase 4: VAN (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Clase 4: VAN
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0203-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270203T183000
+DTEND;TZID=America/New_York:20270203T210000
+TRANSP:OPAQUE
+SUMMARY:Clase 5: gráficas en Looker Studio (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Clase 5: gráficas en Looker Studio
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0204-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270204T183000
+DTEND;TZID=America/New_York:20270204T210000
+TRANSP:OPAQUE
+SUMMARY:Clase 6: tablero en Looker Studio (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Clase 6: tablero en Looker Studio
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0209-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270209T183000
+DTEND;TZID=America/New_York:20270209T203000
+TRANSP:OPAQUE
+SUMMARY:Horas de consulta opcionales (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Horas de consulta opcionales
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0210-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270210T183000
+DTEND;TZID=America/New_York:20270210T203000
+TRANSP:OPAQUE
+SUMMARY:Horas de consulta opcionales (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Horas de consulta opcionales
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sipd2027-0211-es@generationdata.org
+DTSTAMP:20270101T190000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270211T183000
+DTEND;TZID=America/New_York:20270211T203000
+TRANSP:OPAQUE
+SUMMARY:Presentaciones y graduación (Generation Data)
+DESCRIPTION:En línea.\nMás información: https://www.generationdata.org
+ /datos-2027
+LOCATION:En línea
+URL:https://www.generationdata.org/datos-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Presentaciones y graduación
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
